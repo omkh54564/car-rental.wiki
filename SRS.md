@@ -35,7 +35,21 @@
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/42f96bb4-a3b6-4531-a832-f1dcf11afb13)<br>
 
 *Customer:* Represents individuals who interact with the car rental system as customers.<br>
-*Admin:* Represents administrative users who manage the car rental system.
+*Admin:* Represents administrative users who manage the car rental system.<br>
+
+
+
+## Use case table<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/fb3ee782-a6aa-458b-8401-20490481013e)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/2ac39d2d-9edd-4c02-83c4-67b7c1a4eaa2))<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/c16ad994-f1fb-49fe-bf90-3a5506a20df2)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/991ba4cc-3218-400e-b833-ff3de87c8645)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/6978a95a-1bfc-4aba-9a6e-8e4fbfafd5ae)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/ad0b6da5-19aa-48ad-a035-f03a2cc67486)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/a15a33f0-8c85-4052-9681-62fb9d1306c4)<br>
+
+
+
 
 
 
