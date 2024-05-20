@@ -1,3 +1,7 @@
+## Table Of Contents
+1. [Introduction](#Introduction)
+2. [User Interface Overview](#User-Interface-Overview)
+
 ## Car Rental User Guide
 
 ## 1. Introduction
